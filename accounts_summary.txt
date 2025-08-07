@@ -1,0 +1,42 @@
+Account Number: 10001
+Name: Rishi Rawat
+Balance: 130000.00
+Transactions:
+Withdraw: 20000.00
+Withdraw: 50000.00
+Deposit: 200000.00
+-----------------------------
+Account Number: 10002
+Name: Geetanjali Pandey
+Balance: 270000.00
+Transactions:
+Deposit: 20000.00
+Deposit: 250000.00
+-----------------------------
+Account Number: 10003
+Name: Gaurav Bisht
+Balance: 230000.00
+Transactions:
+Deposit: 50000.00
+Withdraw: 20000.00
+Deposit: 200000.00
+-----------------------------
+Account Number: 10004
+Name: Ayush Singhal
+Balance: 280000.00
+Transactions:
+Deposit: 70000.00
+Deposit: 210000.00
+-----------------------------
+Account Number: 10005
+Name: Khushi Rawat
+Balance: 200000.00
+Transactions:
+Withdraw: 800000.00
+Deposit: 1000000.00
+-----------------------------
+Account Number: 10010
+Name: Ayush
+Balance: 0.00
+Transactions:
+-----------------------------

@@ -1,0 +1,6 @@
+Account Number: 10002
+Name: Geetanjali Pandey
+Balance: 270000.00
+Transactions:
+Deposit: 20000.00
+Deposit: 250000.00
